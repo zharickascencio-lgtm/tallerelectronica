@@ -5,32 +5,39 @@
 <title>Encendiendo un Led</title>
 <style>
 @media screen and (max-width:600px){
-.imagen img{
-    width:100% !important;
-    max-width:100%
-    height:auto;
-}
-.div_ppal{
-width:100% !important;
-max-width:100%
-margin:0px auto;
-}
-.tablas table {
-        width: 100% !important;
-        max-width: 100%;
-        table-layout: fixed;   
-        margin: 10px auto;
-}
-.audios audio{
-    width:100% !important;
-    max-width:100%
-    height:auto;
-}
- .tablas td,
-    .tablas th {
-        padding: 4px;
-        font-size: 14px;
-        word-break: break-word;   
+    .div_ppal{
+        width:100% !important;
+        max-width:100%;
+        margin:0 auto;
+    }
+    img.imagen{
+        max-width:100%;
+        height:auto !important;
+    }
+    table.tablas{
+        width:100% !important;
+        max-width:100%;
+        table-layout:fixed;
+        margin:10px auto;
+    }
+    .tablas th{ width:25%; }
+    .tablas td:nth-child(2){ width:35%; }
+    .tablas td:nth-child(3){ width:40%; }
+    .tablas th,
+    .tablas td{
+        padding:4px !important;
+        font-size:14px;
+        word-break:break-word;
+    }
+    .tablas img.imagen{
+        width:100% !important;
+    }
+    audio.audios{
+        width:100% !important;
+        min-width:0;
+        max-width:100%;
+        height:auto;
+    }
 }
 </style>
 </head>
