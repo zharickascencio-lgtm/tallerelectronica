@@ -3,19 +3,36 @@
 <head>
 
 <meta charset="UTF-8">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tipos de sensores</title>
 <style>
+.tabla-scroll{
+    width:100%;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+}
 @media screen and (max-width:600px){
-    .div_ppal{
-        width:100% !important;
-        max-width:100%;
-        margin:0 auto;
+    .tabla-scroll table{
+        width:max-content !important;
+        min-width:100%;
+        table-layout:fixed;
     }
+    .tabla-scroll th,
+    .tabla-scroll td{
+        width:240px;
+    }
+    .tabla-scroll img{
+        max-width:100%;
+        height:auto !important;
+    }
+}
+</style>
 </head>
 
 <body>
 <h1 style="text-align:center;color:#171313">TIPOS DE SENSORES</h1>
+
+<div class="tabla-scroll">
 <table style="width:60%;margin:auto">
  <tr style="background-color:#E4FCBB">
      <th style="padding:15px">SENSOR DE TEMPERATURA</th>
@@ -38,7 +55,9 @@
 
 </tr>
 </table>
+</div>
 <br>
+<div class="tabla-scroll">
 <table style="width:60%;margin:auto">
  <tr style="background-color:#E4FCBB">
      <th style="padding:15px">SENSOR DE LUZ</th>
@@ -61,7 +80,9 @@
 
 </tr>
 </table>
+</div>
 <br>
+<div class="tabla-scroll">
 <table style="width:60%;margin:auto">
 <tr style="background-color:#E4FCBB">
 <th style="padding:15px">SENSOR DE HUMEDAD</th>
@@ -75,6 +96,7 @@
 </td>
 </tr>
 </table>
+</div>
 <p style="text-align:center; background-color:#17324D"></p>
 <p style="text-align:center;background-color:#17324D;color: white;font-size:15px; width:60%;margin:auto"><img src="https://co.creativecommons.net/wp-content/uploads/sites/27/2008/02/by-nc-nd.png"alt="humedad"style="widht:50px;height:40px"><br>&copy Creado Zharick A. |<br> Todos los derechos reservados</p>
 </body>
